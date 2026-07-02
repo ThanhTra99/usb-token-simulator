@@ -1,0 +1,18 @@
+# Generated, machine-specific, and test-only secret artifacts — never commit.
+# Re-create them anytime with: ./scripts/init-token.sh  (or reset-token.sh)
+
+# SoftHSM token store (per-machine token state)
+tokens/*
+
+# Generated keys / certificates (test-only, but still keys — keep them out of git)
+certs/*.pem
+certs/*.der
+
+# Generated SoftHSM config (contains an absolute, machine-specific token path)
+config/softhsm2.conf
+
+# Sign-test artifacts and debug output
+logs/*
+
+# Keep the directory layout in git
+!**/.gitkeep
